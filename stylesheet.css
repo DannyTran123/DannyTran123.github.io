@@ -81,24 +81,25 @@
   p,
   a {
     font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 14px;
+    font-size: 17px;
+    line-height: 1.55;
   }
   
   strong {
     font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 14px;
+    font-size: 17px;
   }
   
   h2 {
     margin: 0;
     font-weight: normal;
     font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 22px;
+    font-size: 28px;
   }
   
   .papertitle {
     font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 14px;
+    font-size: 18px;
     font-weight: 700;
   }
   
@@ -106,22 +107,28 @@
     padding-top: 20px;
     margin: 0;
     font-family: 'Lato', Verdana, Helvetica, sans-serif;
-    font-size: 32px;
+    font-size: 44px;
   }
   
   .one {
-    width: 160px;
-    height: 160px;
+    width: 100%;
+    max-width: 260px;
     position: relative;
   }
   
   .two {
-    width: 160px;
-    height: 160px;
-    position: absolute;
+    width: 100%;
+    position: relative;
     transition: opacity .2s ease-in-out;
     -moz-transition: opacity .2s ease-in-out;
     -webkit-transition: opacity .2s ease-in-out;
+  }
+  
+  .two img,
+  .two video {
+    display: block;
+    width: 100%;
+    height: auto;
   }
   
   .fade {
@@ -132,4 +139,9 @@
   
   span.highlight {
     background-color: #ffffd0;
+  }
+  @media (max-width: 600px) {
+    .name {
+      font-size: 34px;
+    }
   }
